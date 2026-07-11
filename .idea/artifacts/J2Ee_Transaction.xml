@@ -1,0 +1,6 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="J2Ee-Transaction">
+    <output-path>$PROJECT_DIR$/out/artifacts/J2Ee_Transaction</output-path>
+    <root id="archive" name="J2Ee-Transaction.war" />
+  </artifact>
+</component>
